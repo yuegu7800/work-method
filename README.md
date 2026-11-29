@@ -1,8 +1,10 @@
 # Work Method · 任务交接与独立复盘
 
-Work Method 是一份中文 AI Skill。当任务需要第二个人核对时，它帮助主聊天把原始材料、待审版本和一个明确的问题交给复盘者。工作中断后，接手者可以从上次核实的进度继续。
+[English guide](README.en.md) · [中文案例](references/examples.md)
 
-A Chinese-language skill for task handoffs, independent review, and resuming interrupted work. Tested in Codex. Automated handoffs require tools to assign work to another chat and read its results.
+Work Method 提供中英文工作指令。当任务需要第二个人核对时，它帮助主聊天把原始材料、待审版本和一个明确的问题交给复盘者。工作中断后，接手者可以从上次核实的进度继续。
+
+A bilingual skill for task handoffs, independent review, and resuming interrupted work. Tested in Codex. Automated handoffs require tools to assign work to another chat and read its results.
 
 [下载安装包](https://github.com/yuegu7800/work-method/releases/latest/download/work-method.zip) · [工作方法案例](references/examples.md) · [阅读 Skill 原文](SKILL.md)
 
@@ -10,7 +12,9 @@ A Chinese-language skill for task handoffs, independent review, and resuming int
 
 ## 安装与第一次使用
 
-解压上方安装包，保留整个 `work-method/` 文件夹，里面包含 `SKILL.md` 和 `references/examples.md`。在 Codex 中，把该文件夹放进 `~/.codex/skills/`。如果设置了 `CODEX_HOME`，则放进它下面的 `skills/`。使用其他支持 `SKILL.md` 的工具时，按该工具的技能目录约定安装。
+普通聊天里可直接粘贴中文或英文指令，再给出任务；需要独立复盘时，把材料交给另一个聊天并带回结果。
+
+使用支持 Skill 的工具时，解压上方安装包，保留整个 `work-method/` 文件夹，里面包含双语指令和双语案例。在 Codex 中，把该文件夹放进 `~/.codex/skills/`。如果设置了 `CODEX_HOME`，则放进它下面的 `skills/`。使用其他支持 `SKILL.md` 的工具时，按该工具的技能目录约定安装。
 
 在新聊天里附上会议记录，试试这个请求。
 

@@ -1,9 +1,13 @@
 ---
 name: work-method
-description: 为办公、研究或开发任务判断是否值得分工，选择角色和依赖顺序。支持当前任务内的协作，以及在用户指定的多个独立可见聊天之间派工、多轮修订、独立复盘（T3）和中断续接。
+description: Task handoffs, independent review and resuming interrupted work. 为办公、研究或开发任务判断是否值得分工，选择角色和依赖顺序。支持当前任务内的协作，以及在用户指定的多个独立可见聊天之间派工、多轮修订、独立复盘和中断续接。适用于支持 SKILL.md 的 AI agent，自动跨聊天接力取决于宿主能力。
 ---
 
-# 跨对话工作方法
+# 跨对话工作方法 / Work Method
+
+For English requests, follow [the English instructions](SKILL.en.md). Respond in the user’s preferred language.
+
+普通聊天也可以直接粘贴本说明。需要独立复盘时，可把材料交给另一个聊天，再把结论带回；宿主提供协作工具时可自动交接。
 
 直接接受用户目标的聊天负责协调和交付。先确定成果的用途和验收条件，沿用用户已选定的范围和授权。收到带有角色和轮次的派工时，无论是任务内的子对话还是侧栏里的独立聊天，都按指定角色工作，在本聊天留下结果供协调者读取。
 
